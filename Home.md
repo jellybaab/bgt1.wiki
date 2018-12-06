@@ -1,6 +1,6 @@
 Welcome to the bgt1 wiki!
 
-This is project I did for a test. Hopefully, it can be of use to others. It still needs a lot of help before it can be a general use utility. For example:
+This is a project I did for a test. Hopefully, it can be of use to others. It still needs a lot of help before it can be a general use utility. For example:
 
 * The keyring uses a local encrypted file backend since I was running it on a headless Linux machine at AWS, but it can always point to a more robust keychain.
 * The entropy of the seed probably could be improved? Maybe?
